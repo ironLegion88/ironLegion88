@@ -229,6 +229,62 @@ ARTWORK = {
   <circle cx="691" cy="43" r="4" fill="{muted}"/>
 </svg>
 """,
+    "fleetmesh": """
+<svg role="img" aria-label="FleetMesh. A Raspberry Pi sends an inference request to a Jetson with its own workload." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
+  <title>FleetMesh. A Raspberry Pi sends an inference request to a Jetson with its own workload.</title>
+  <rect width="340" height="112" fill="{bg}"/>
+  <rect x="20" y="31" width="78" height="50" rx="4" fill="{tint}"/>
+  <rect x="207" y="20" width="113" height="72" rx="4" fill="{tint}"/>
+  <path d="M106 47H196m-7-6 7 6-7 6M196 66H106m7-6-7 6 7 6" stroke="{accent}" stroke-width="2" fill="none"/>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="17" text-anchor="middle" fill="{fg}">
+    <text x="59" y="62">Pi 5</text>
+    <text x="263.5" y="44">Jetson</text>
+  </g>
+  <rect x="220" y="56" width="87" height="22" rx="3" fill="{surface}"/>
+  <path d="M227 67h12l4-5 6 10 5-5h13l4-5 6 10 5-5h18" stroke="{accent}" stroke-width="1.8" fill="none"/>
+</svg>
+""",
+    "proximesh": """
+<svg role="img" aria-label="ProxiMesh. Wireless mesh nodes around two vehicles at a shared zone." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
+  <title>ProxiMesh. Wireless mesh nodes around two vehicles at a shared zone.</title>
+  <rect width="340" height="112" fill="{bg}"/>
+  <path d="M23 42H148V17H193V42H317M23 82H148V96M193 96V82H317" stroke="{muted}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>
+  <rect x="148" y="42" width="45" height="40" rx="3" fill="{tint}"/>
+  <path d="M53 24 169 29 289 24 170 91 53 24m116 5 1 62" stroke="{accent}" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+  <g fill="{accent}">
+    <circle cx="53" cy="24" r="5"/>
+    <circle cx="169" cy="29" r="5"/>
+    <circle cx="289" cy="24" r="5"/>
+    <circle cx="170" cy="91" r="5"/>
+  </g>
+  <rect x="66" y="51" width="44" height="22" rx="5" fill="{accent}"/>
+  <path d="M81 56h13l6 6-6 6H81Z" fill="{on_accent}"/>
+  <rect x="226" y="51" width="50" height="22" rx="4" fill="{surface}" stroke="{muted}" stroke-width="1.4"/>
+  <path d="M234 55H268M234 69H268M251 57l-6 5 6 5" stroke="{accent}" stroke-width="1.6" fill="none"/>
+</svg>
+""",
+    "graphloom": """
+<svg role="img" aria-label="Graphloom. A cycle in a directed graph and two rounds of updates after cycle repair." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
+  <title>Graphloom. A cycle in a directed graph and two rounds of updates after cycle repair.</title>
+  <rect width="340" height="112" fill="{bg}"/>
+  <rect x="20" y="17" width="124" height="78" rx="4" fill="{tint}"/>
+  <rect x="221" y="18" width="34" height="76" rx="4" fill="{tint}"/>
+  <rect x="286" y="18" width="34" height="76" rx="4" fill="{tint}"/>
+  <g fill="none" stroke="{muted}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M49 60 74 40m-7 0h7l-1 7M88 41l22 20m-2-7 2 7-7-1M110 70H50m5-4-5 4 5 4"/>
+    <path d="M180 54 229 34m-7-1 7 1-4 5M180 58l49 20m-4-5 4 5-7 1M246 33l49 20m-4-5 4 5-7 1M246 79l49-20m-7-1 7 1-4 5"/>
+  </g>
+  <g fill="{accent}">
+    <circle cx="43" cy="70" r="6"/>
+    <circle cx="81" cy="34" r="6"/>
+    <circle cx="117" cy="70" r="6"/>
+    <circle cx="174" cy="56" r="6"/>
+    <circle cx="238" cy="31" r="6"/>
+    <circle cx="238" cy="81" r="6"/>
+    <circle cx="303" cy="56" r="6"/>
+  </g>
+</svg>
+""",
     "ifkg": """
 <svg role="img" aria-label="Food Knowledge Graph. RDF and a slightly tilted GraphQL block." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
   <title>Food Knowledge Graph. RDF and a slightly tilted GraphQL block.</title>

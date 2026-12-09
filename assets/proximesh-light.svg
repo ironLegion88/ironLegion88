@@ -1,0 +1,17 @@
+<svg role="img" aria-label="ProxiMesh. Wireless mesh nodes around two vehicles at a shared zone." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" width="340" height="112">
+  <title>ProxiMesh. Wireless mesh nodes around two vehicles at a shared zone.</title>
+  <rect width="340" height="112" fill="#FAF4EB"/>
+  <path d="M23 42H148V17H193V42H317M23 82H148V96M193 96V82H317" stroke="#674E42" stroke-opacity=".5" stroke-width="1.2" fill="none"/>
+  <rect x="148" y="42" width="45" height="40" rx="3" fill="#F5E1D8"/>
+  <path d="M53 24 169 29 289 24 170 91 53 24m116 5 1 62" stroke="#9C3037" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+  <g fill="#9C3037">
+    <circle cx="53" cy="24" r="5"/>
+    <circle cx="169" cy="29" r="5"/>
+    <circle cx="289" cy="24" r="5"/>
+    <circle cx="170" cy="91" r="5"/>
+  </g>
+  <rect x="66" y="51" width="44" height="22" rx="5" fill="#9C3037"/>
+  <path d="M81 56h13l6 6-6 6H81Z" fill="#FFFFFF"/>
+  <rect x="226" y="51" width="50" height="22" rx="4" fill="#FFF9F2" stroke="#674E42" stroke-width="1.4"/>
+  <path d="M234 55H268M234 69H268M251 57l-6 5 6 5" stroke="#9C3037" stroke-width="1.6" fill="none"/>
+</svg>
